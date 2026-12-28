@@ -14,25 +14,20 @@ Currently a Software Developer at **PropEdge Valuations**. Open to .NET full-sta
 
 ## Selected work
 
-- **Indian Holiday Trip** — [indianholidaytrip.com](https://www.indianholidaytrip.com)
-  Led the migration of this live travel platform from WebForms to **ASP.NET Core 8** after the original senior engineer left — APIs, stored procedures, admin panel, frontend, Razor Pages for SEO, and xUnit tests written with GitHub Copilot.
-  `ASP.NET Core 8` `SQL Server` `Razor Pages` `jQuery` `AWS S3` `xUnit`
+- **Indian Holiday Trip** — [indianholidaytrip.com](https://www.indianholidaytrip.com). Led the migration of this live travel platform from WebForms to **ASP.NET Core 8** after the original senior engineer left — APIs, stored procedures, admin panel, frontend, Razor Pages for SEO, and xUnit tests written with GitHub Copilot.  
+  `ASP.NET Core 8` · `SQL Server` · `Razor Pages` · `jQuery` · `AWS S3` · `xUnit`
 
-- **Land Listings & Deals Platform** — PropEdge Valuations *(pre-launch)*
-  Led a three-developer team as Project Lead and built the backend and database from scratch: ASP.NET Core 8, EF Core and ADO.NET, a MySQL → SQL Server migration, React components, Zustand state for Google Maps, global exception middleware, custom rate limiting, and a two-way authentication handoff with the legacy PE Plus WebForms application using encrypted single-use tokens, OTP and city-level claims.
-  `ASP.NET Core 8` `EF Core` `SQL Server` `React` `Zustand` `Web Forms`
+- **Land Listings & Deals Platform** — PropEdge Valuations (pre-launch). Led a three-developer team as Project Lead and built the backend and database from scratch: ASP.NET Core 8, EF Core and ADO.NET, a MySQL → SQL Server migration, React components, Zustand state for Google Maps, global exception middleware, custom rate limiting, and a two-way authentication handoff with the legacy PE Plus WebForms application using encrypted single-use tokens, OTP and city-level claims.  
+  `ASP.NET Core 8` · `EF Core` · `SQL Server` · `React` · `Zustand` · `Web Forms`
 
-- **ZenFlowHR** — [zenflowhr.com](https://www.zenflowhr.com)
-  Live multi-tenant HRMS. In a four-developer team I delivered compliance, consent and policy workflows with Hangfire reminders; an error-management lifecycle (assign, transfer, lock, close) with CQRS handlers, audit history and REST endpoints; leave and overtime notification handlers with unit tests; system-role permissions; and tenant branding with logo upload, cropping and custom themes.
-  `ASP.NET Core` `Hangfire` `CQRS` `SQL Server` `xUnit`
+- **ZenFlowHR** — [zenflowhr.com](https://www.zenflowhr.com). Live multi-tenant HRMS: in a four-developer team I delivered compliance, consent and policy workflows with Hangfire reminders; an error-management lifecycle (assign, transfer, lock, close) with CQRS handlers, audit history and REST endpoints; leave and overtime notification handlers with unit tests; system-role permissions; and tenant branding with logo upload, cropping and custom themes.  
+  `ASP.NET Core` · `Hangfire` · `CQRS` · `SQL Server` · `xUnit`
 
-- **SEO Workflow Automation** — Paramount Infosystems
-  Automated the team's manual SEO backlink workflow with Claude Sonnet in Chrome, following structured instructions maintained in Obsidian. It reached an 85% success rate and the team adopted it.
-  `Claude Sonnet` `Chrome` `Obsidian`
+- **SEO Workflow Automation** — Paramount Infosystems. Automated the team's manual SEO backlink workflow with Claude Sonnet in Chrome, following structured instructions maintained in Obsidian. It reached an 85% success rate and the team adopted it.  
+  `Claude Sonnet` · `Chrome` · `Obsidian`
 
-- **Calendar & Timesheets** — PropEdge Valuations
-  Currently delivering features across the internal Calendar ASP.NET MVC application and PE Plus WebForms, including a daily background worker that emails employees missing timesheets after accounting for holidays, time off and approved leave, plus Excel import/export.
-  `ASP.NET MVC` `Web Forms` `SQL Server`
+- **Calendar & Timesheets** — PropEdge Valuations. Currently delivering features across the internal Calendar ASP.NET MVC application and PE Plus WebForms, including a daily background worker that emails employees missing timesheets after accounting for holidays, time off and approved leave, plus Excel import/export.  
+  `ASP.NET MVC` · `Web Forms` · `SQL Server`
 
 ---
 
